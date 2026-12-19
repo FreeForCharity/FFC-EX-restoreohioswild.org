@@ -10,7 +10,13 @@ export type Program = {
 
 // Empty in the template: the site build (701) and the refill run (708) write
 // the charity's programs from its application.
-export const programs: Program[] = []
+export const programs: Program[] = [
+  {
+    title: 'Rushcreek Watershed Conservation.',
+    description:
+      'Assist Lake of the Four Seasons with restoration to conserve the watershed’s natural resources.',
+  },
+]
 
 /** Programs with a title; the section and its nav link key off this list. */
 export const configuredPrograms: Program[] = programs.filter(

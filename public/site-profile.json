@@ -1,11 +1,11 @@
 {
   "schemaVersion": "ffc.site-profile.v1",
   "siteId": "https://freeforcharity.github.io",
-  "siteName": "Free For Charity",
+  "siteName": "Restore Ohios Wild Foundation",
   "canonicalUrl": "https://freeforcharity.github.io",
   "organization": {
-    "name": "Free For Charity",
-    "ein": "46-2471893",
+    "name": "Restore Ohios Wild Foundation",
+    "ein": "42-4426629",
     "nonprofitStatus": "https://schema.org/Nonprofit501c3"
   },
   "supportedBy": {
@@ -18,7 +18,7 @@
     "branch": "main"
   },
   "contacts": {
-    "primaryEmail": "clarkemoyer@freeforcharity.org",
+    "primaryEmail": "restoreohioswild@gmail.com",
     "vulnerabilityDisclosureUrl": "https://freeforcharity.github.io/vulnerability-disclosure-policy"
   },
   "profileEndpoints": {

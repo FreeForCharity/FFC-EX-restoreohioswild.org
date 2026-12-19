@@ -1,0 +1,35 @@
+{
+  "domain": "restoreohioswild.org",
+  "charityName": "Restore Ohios Wild Foundation",
+  "websiteSituation": "",
+  "currentWebsiteUrl": "",
+  "domainRegistrar": "",
+  "requesterGitHubUsername": "jenwellman88",
+  "technicalPocGitHubUsername": "jenwellman88",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "restoreohioswild@gmail.com",
+    "phone": "740-652-5166",
+    "address": "Lancaster, OH",
+    "ein": "42-4426629",
+    "irsStatus": "501(c)(3) (approved)",
+    "guideStarProfileUrl": "https://app.candid.org/profile/16779077/restore-ohios-wild-foundation/?pkId=7b971ef6-cc86-4424-86b3-371c43087333&isActive=true",
+    "guideStarDirectProfileUrl": "https://app.candid.org/profile/16779077/restore-ohios-wild-foundation/?pkId=7b971ef6-cc86-4424-86b3-371c43087333&isActive=true",
+    "socialLinks": [
+      "facebook: https://www.facebook.com/share/19qhN9g8yx/",
+      "linkedin: https://www.linkedin.com/company/restore-ohios-wild-foundation/"
+    ],
+    "mission": "Our mission is to raise funds through donations, grants, and other activities to help conserve, protect, and restore Ohio’s waterways, land, and wildlife.",
+    "donationUrl": "https://www.zeffy.com/en-US/donation-form/donate-to-help-ohio",
+    "volunteerUrl": "https://www.idealist.org/en/nonprofit/b232ac3b0a574968a72839ae291d3578-restore-ohios-wild-foundation-lancaster"
+  },
+  "leadership": [
+    "Dale Wellman | Board President",
+    "Bambie Graley | Board Secretary",
+    "Jennifer Wellman | Board Treasurer",
+    "Natalie Byers | Grants Program Manager"
+  ],
+  "generatedUtc": "2026-12-19T18:52:35.6343986Z",
+  "pendingFields": [],
+  "pendingRendered": true
+}
